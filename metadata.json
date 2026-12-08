@@ -1,0 +1,6 @@
+{
+  "name": "여백과 식탁 — 일본 4대 도시 취향 매거진",
+  "description": "8개의 라이프스타일·미식 질문을 통해 도쿄, 오사카, 교토, 후쿠오카 중 나에게 가장 잘 맞는 일본 여행지와 2박 3일 일정을 제안하는 에디토리얼 매거진.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
